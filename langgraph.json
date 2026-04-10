@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "country_agent": "./agent/graph.py:graph"
+  },
+  "env": ".env",
+  "python_path": "./env/Scripts/python.exe"
+}
